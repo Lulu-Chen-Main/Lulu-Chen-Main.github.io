@@ -31,6 +31,7 @@ My earlier research examined transboundary air pollution and its health and clim
 
 ## Selected Recent Publications
 
+- Kerr, G. H., Amegah, K., **Chen, L.**, *et al.* (2026). **Tropospheric Ozone Assessment Report II: Changing health impacts of global ozone exposure.** *Philosophical Transactions of the Royal Society A*. [DOI](https://doi.org/10.1098/rsta.2025.0268)
 - Goldberg, D. L., *et al.*, including **Lulu Chen** (2026). **Contrasting the TEMPO and TROPOMI Views of Tropospheric NO<sub>2</sub>: Implications for Diurnal Variability and Model Evaluation.** *Journal of Geophysical Research: Atmospheres*. [DOI](https://doi.org/10.1029/2026JD046905)
 - Siu, T. K., Goldberg, D. L., Kerr, G. H., **Chen, L.**, *et al.* (2025). **Tropospheric NO<sub>2</sub> Patterns in Eastern Canada Using the First Year of TEMPO Observations.** *Journal of Geophysical Research: Atmospheres*. [DOI](https://doi.org/10.1029/2025JD044757)
 - **Chen, L.**, Lin, J., Xu, J., *et al.* (2025). **Chemically enhanced transboundary ozone pollution suppresses city-level emission control benefits.** *Environmental Research Letters*, 20, 054009. [DOI](https://doi.org/10.1088/1748-9326/adc1e1)
