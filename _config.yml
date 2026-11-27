@@ -8,11 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Lulu Chen | Atmospheric & Environmental Health Scientist"
+title                    : "Lulu Chen | GWU | Atmospheric & Environmental Health Scientist"
 title_separator          : "-"
 name                     : &name "Lulu Chen"
-description              : &description "Lulu Chen is an atmospheric and environmental health scientist studying air pollution, satellite remote sensing, environmental justice, and pollution-related health disparities."
-url                      : https://Lulu-Chen-Main.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
+description              : &description "Lulu Chen, PhD, is a Postdoctoral Associate at George Washington University (GWU) studying air pollution, satellite remote sensing, environmental health, and exposure disparities."
+url                      : https://lulu-chen-main.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Lulu-Chen-Main/Lulu-Chen-Main.github.io"
 
@@ -21,12 +21,12 @@ repository               : "Lulu-Chen-Main/Lulu-Chen-Main.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Lulu Chen1.png"
+  avatar           : "lulu-chen-profile.jpg"
   name             : "Lulu Chen"
   pronouns         : "she/her"  
   bio              : "Postdoctoral Associate"
   location         : "Washington, DC"
-  employer         : "George Washington University"
+  employer         : "George Washington University (GWU)"
   uri              : # URL
   email            : lulu.chen1@gwu.edu
 

@@ -37,10 +37,17 @@
   "name": {{ site.author.name | jsonify }},
   "honorificSuffix": "PhD",
   "url": {{ page.url | absolute_url | jsonify }},
+  "@id": {{ page.url | absolute_url | append: "#person" | jsonify }},
+  "image": {{ site.author.avatar | prepend: "/images/" | absolute_url | jsonify }},
+  "sameAs": [
+    {{ site.author.googlescholar | jsonify }},
+    {{ site.author.orcid | jsonify }},
+    {{ site.author.researchgate | jsonify }}
+  ],
   "jobTitle": {{ site.author.bio | jsonify }},
-  "affiliation": {
+  "worksFor": {
     "@type": "Organization",
-    "name": {{ site.author.employer | jsonify }},
+    "name": "George Washington University",
     "alternateName": "GWU",
     "url": "https://www.gwu.edu/"
   },
