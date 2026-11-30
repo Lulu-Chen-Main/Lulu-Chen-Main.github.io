@@ -1,6 +1,8 @@
 ---
 layout: archive
 permalink: /publications/
+title: "Publications"
+description: "Research publications by Lulu Chen, PhD, at George Washington University (GWU)."
 author_profile: true
 redirect_from:
 ---
